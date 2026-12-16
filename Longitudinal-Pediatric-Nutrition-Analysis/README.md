@@ -4,7 +4,7 @@
 
 This project showcases the quantitative analysis component of a research capstone examining longitudinal pediatric nutrition and anthropometric outcomes using real-world health data.
 
-The analytical workflow was conducted across **SAS and R**. SAS was used for initial data preparation, recoding, integration of longitudinal records, and exploratory mixed-effects modeling. R was subsequently used for additional data cleaning and feature engineering, longitudinal data preparation, statistical modeling, model diagnostics, and visualization.
+The analytical workflow was conducted across SAS and R. SAS was used for initial data preparation, recoding, integration of longitudinal records, and exploratory mixed-effects modeling. R was subsequently used for additional data cleaning and feature engineering, longitudinal data preparation, statistical modeling, model diagnostics, and visualization.
 
 The analysis involved repeated observations for individual participants, requiring integration of dietary recall and follow-up records across time and statistical methods that account for within-participant correlation.
 
@@ -16,7 +16,7 @@ The analysis involved repeated observations for individual participants, requiri
 - Integrated dietary recall and follow-up records using participant and time identifiers
 - Evaluated missingness, duplicate observations, and longitudinal follow-up patterns
 
-### 2. Feature Engineering
+### 2. Data Preparation
 - Constructed housing and food-security measures from questionnaire responses
 - Standardized nutritional and anthropometric classifications
 - Derived nutritional supplementation variables
@@ -71,8 +71,6 @@ The repository is intended to demonstrate the analytical workflow, and programmi
 ## Reproducibility
 
 Because the original research data cannot be publicly distributed, the scripts are provided as demonstrations of the analytical workflow rather than as a fully reproducible copy of the original study analysis.
-
-## Repository Structure
 
 ## Repository Structure
 
